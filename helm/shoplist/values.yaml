@@ -12,6 +12,12 @@ backend:
     limits:
       cpu: "500m"
       memory: "256Mi"
+
+backup:
+  enabled: true
+  schedule: "0 2 * * *"
+  storage: 1Gi
+  
 stats:
   replicas: 1
   image:
