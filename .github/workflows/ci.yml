@@ -30,6 +30,7 @@ jobs:
     needs: test                                 # only after test passed
     runs-on: ubuntu-latest
     strategy:
+      max-parallel: 1
       matrix:
         service: [backend, stats, frontend]     # three copies of this job, in parallel
     steps:
