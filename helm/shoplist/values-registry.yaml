@@ -1,0 +1,13 @@
+imagePullPolicy: IfNotPresent
+backend:
+  image:
+    repository: ghcr.io/lali507/shoplist-backend
+    tag: latest
+stats:
+  image:
+    repository: ghcr.io/lali507/shoplist-stats
+    tag: latest
+frontend:
+  image:
+    repository: ghcr.io/lali507/shoplist-frontend
+    tag: latest 
